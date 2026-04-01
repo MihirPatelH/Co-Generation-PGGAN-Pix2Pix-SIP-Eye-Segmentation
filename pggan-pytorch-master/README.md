@@ -73,8 +73,7 @@ The most recent training run saves generated masks organised by resolution stage
 | `resl_8` | 256 × 256 | Final resolution outputs |
 | `grid/` | Mixed | Grid snapshots showing multiple samples |
 
-File naming convention: `<tick>_<phase>_G<val>_D<val>.jpg`
-- **phase**: `init`, `gtrns` (generator transition), `gstab` (generator stabilisation), `dtrns` (discriminator transition), `dstab` (discriminator stabilisation), `final`
+
 
 ### Archived Runs (`.zip` files in `repo/`)
 
