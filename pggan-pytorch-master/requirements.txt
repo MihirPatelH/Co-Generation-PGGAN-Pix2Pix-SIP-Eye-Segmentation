@@ -1,0 +1,23 @@
+# Machine Learning & AI
+tensorflow==2.20.0
+torch==2.5.1
+torchvision==0.20.1
+torchaudio==2.5.1
+keras==3.11.3
+
+# Data Analysis & Science
+numpy
+scipy==1.15.3
+pandas
+matplotlib==3.10.5
+seaborn==0.13.2
+
+# Finance Data
+yfinance==0.2.65
+nsepython==2.97
+
+# Utilities
+tqdm==4.67.1
+requests==2.32.4
+beautifulsoup4==4.13.5
+PyYAML
